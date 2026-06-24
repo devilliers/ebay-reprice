@@ -1,0 +1,10 @@
+# secrets
+.env
+token.json
+
+# build output
+/ebay-reprice
+/dist/
+
+# go
+*.test
